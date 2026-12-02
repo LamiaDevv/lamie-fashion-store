@@ -103,4 +103,4 @@ Product and editorial photography sourced from [Unsplash](https://unsplash.com/)
 
 ---
 
-**Created by LAMIA ALSHAMARI**
+**Created by LAMIA ALSHAMMARI**
